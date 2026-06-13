@@ -25,16 +25,16 @@
 
 % ---------- Boxen ----------
 \newtcolorbox[auto counter,number within=section]{defbox}[2][]{%
-  enhanced,colback=blue!4,colframe=blue!55!black,
+  enhanced,breakable,colback=blue!4,colframe=blue!55!black,
   title={Definition~\thetcbcounter: #2},fonttitle=\bfseries,#1}
 \newtcolorbox[auto counter,number within=section]{satzbox}[2][]{%
-  enhanced,colback=green!5,colframe=green!40!black,
+  enhanced,breakable,colback=green!5,colframe=green!40!black,
   title={Satz/Formel~\thetcbcounter: #2},fonttitle=\bfseries,#1}
 \newtcolorbox[auto counter,number within=section]{bspbox}[2][]{%
-  enhanced,colback=orange!6,colframe=orange!70!black,
-  title={Beispiel~\thetcbcounter: #2},fonttitle=\bfseries,breakable,#1}
+  enhanced,breakable,colback=orange!6,colframe=orange!70!black,
+  title={Beispiel~\thetcbcounter: #2},fonttitle=\bfseries,#1}
 \newtcolorbox{merkbox}[1][]{%
-  enhanced,colback=red!4,colframe=red!60!black,
+  enhanced,breakable,colback=red!4,colframe=red!60!black,
   title={Typische Fehlerquellen \& Merksätze},fonttitle=\bfseries,#1}
 
 \title{Numerical Methods\\\large Zusammenfassung der Vorlesungsnotizen von Prof.\ Dr.-Ing.\ Mark Schutera}

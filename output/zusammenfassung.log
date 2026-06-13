@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.29 (TeX Live 2026/Arch Linux) (preloaded format=pdflatex 2026.6.12)  12 JUN 2026 13:22
+This is pdfTeX, Version 3.141592653-2.6-1.40.29 (TeX Live 2026/Arch Linux) (preloaded format=pdflatex 2026.6.1)  13 JUN 2026 14:27
 entering extended mode
  restricted \write18 enabled.
  %&-line parsing enabled.
@@ -1170,13 +1170,13 @@ Overfull \hbox (23.7128pt too wide) in paragraph at lines 140--141
 rce-Fehleranalyse des Zwei-Gleichungs-
  []
 
-[24]
+
 Overfull \hbox (10.02269pt too wide) in paragraph at lines 146--147
 []\T1/lmr/m/n/10.95 Wie wir-ken sich Stö-run-gen der Ein-ga-be-da-ten auf die n
 u-me-ri-sche Lö-sung des Zwei-Gleichungs-
  []
 
-) (./sections/thema_4.tex [25] [26] [27]
+[24]) (./sections/thema_4.tex [25] [26] [27]
 Package hyperref Info: bookmark level for unknown algorithm defaults to 0 on in
 put line 68.
  [28] [29] [30] [31] [32]
@@ -1258,14 +1258,13 @@ Overfull \hbox (160.33022pt too wide) in paragraph at lines 300--301
 ds.git\T1/lmr/m/n/10.95 ,
  []
 
-[35]) (./sections/thema_5.tex [36] [37] [38] [39] [40] [41] [42] [43] [44]
-[45]
+[35] [36]) (./sections/thema_5.tex [37] [38] [39] [40] [41] [42] [43]
 Overfull \hbox (4.42389pt too wide) in paragraph at lines 427--429
 []\T1/lmr/bx/n/10.95 Code [S. 54]: [][]$\T1/lmtt/m/n/10.95 https : / / github .
  com / Quillstacks / lecturecode _ numericalmethods . git$[][] 
  []
 
-[46]) (./sections/thema_6.tex [47] [48]
+[44] [45] [46]) (./sections/thema_6.tex [47]
 Overfull \hbox (22.71371pt too wide) detected at line 78
 \OML/lmm/m/it/10.95 f\OT1/lmr/m/n/10.95 (\OMS/lmsy/m/n/10.95 ^^@\OT1/lmr/m/n/10
 .95 0\OML/lmm/m/it/10.95 :\OT1/lmr/m/n/10.95 5) = [](\OMS/lmsy/m/n/10.95 ^^@\OT
@@ -1295,19 +1294,19 @@ lmm/m/it/10.95 f\OT1/lmr/m/n/10.95 (\OMS/lmsy/m/n/10.95 ^^@\OT1/lmr/m/n/10.95 0
 it/10.95 :\OT1/lmr/m/n/10.95 17260
  []
 
-[49] [50]
+[48]
 Underfull \hbox (badness 4391) in paragraph at lines 148--148
 []\T1/lmr/bx/n/10.95 Satz/Formel 6.1: Tri-vi-als-te Integral-Approximation: ein
  Mittelpunkts-
  []
 
-[51]
+[49] [50]
 Underfull \hbox (badness 7558) in paragraph at lines 233--233
 []\T1/lmr/bx/n/10.95 Satz/Formel 6.3: Her-lei-tung der Simpson-Gewichte über La
 grange-
  []
 
-[52] [53] [54] [55]
+[51] [52] [53]
 
 Package hyperref Warning: Token not allowed in a PDF string (Unicode):
 (hyperref)                removing `math shift' on input line 447.
@@ -1345,7 +1344,7 @@ Package hyperref Warning: Token not allowed in a PDF string (Unicode):
 Package hyperref Warning: Token not allowed in a PDF string (Unicode):
 (hyperref)                removing `math shift' on input line 447.
 
-
+[54]
 Overfull \hbox (35.98732pt too wide) detected at line 475
 []  \OMS/lmsy/m/n/10.95 ^^Y  \OML/lmm/m/it/10.95 h \OMS/lmsy/m/n/10.95 ^^A []\O
 ML/lmm/m/it/10.95 f\OT1/lmr/m/n/10.95 (\OMS/lmsy/m/n/10.95 ^^@\OT1/lmr/m/n/10.9
@@ -1361,7 +1360,7 @@ sy/m/n/10.95 ^^@\OT1/lmr/m/n/10.95 1\OML/lmm/m/it/10.95 :\OT1/lmr/m/n/10.95 932
 /lmr/m/n/10.95 966485
  []
 
-[56]
+
 Overfull \hbox (130.42424pt too wide) detected at line 499
 \OML/lmm/m/it/10.95 T[]  \OT1/lmr/m/n/10.95 =  [][]\OML/lmm/m/it/10.95 f\OT1/lm
 r/m/n/10.95 (\OMS/lmsy/m/n/10.95 ^^@\OT1/lmr/m/n/10.95 2) + 2\OML/lmm/m/it/10.9
@@ -1394,29 +1393,29 @@ n/10.95 84147)[]  =  [] \OMS/lmsy/m/n/10.95 ^^A \OT1/lmr/m/n/10.95 (\OMS/lmsy/m
 m/n/10.95 956788
  []
 
-[57] [58]
+[55] [56] [57]
 Overfull \hbox (4.42389pt too wide) in paragraph at lines 635--637
 []\T1/lmr/bx/n/10.95 Code [S. 68]: [][]$\T1/lmtt/m/n/10.95 https : / / github .
  com / Quillstacks / lecturecode _ numericalmethods . git$[][] 
  []
 
-[59]
+[58]
 Underfull \hbox (badness 1199) in paragraph at lines 713--720
 []\T1/lmr/bx/n/10.95 Composite-Faktoren ver-wech-seln: \T1/lmr/m/n/10.95 Tra-pe
 z $[]$ mit Ge-wich-ten 1--2--$[] $--2--1;
  []
 
-) [60] [61] (./zusammenfassung.aux)
+[59]) [60] (./zusammenfassung.aux)
  ***********
 LaTeX2e <2025-11-01>
 L3 programming layer <2020/03/25>
  ***********
  ) 
 Here is how much of TeX's memory you used:
- 34414 strings out of 469462
- 695232 string characters out of 5468614
- 1256980 words of memory out of 5000000
- 62178 multiletter control sequences out of 15000+600000
+ 34423 strings out of 469462
+ 695395 string characters out of 5468615
+ 1258040 words of memory out of 5000000
+ 62188 multiletter control sequences out of 15000+600000
  747932 words of font info for 126 fonts, out of 8000000 for 9000
  14 hyphenation exceptions out of 8191
  124i,14n,121p,11218b,1078s stack positions out of 10000i,1000n,20000p,200000b,200000s
@@ -1440,10 +1439,10 @@ lm/lmsy8.pfb></usr/share/texmf-dist/fonts/type1/public/lm/lmtt10.pfb></usr/shar
 e/texmf-dist/fonts/type1/public/lm/lmtt9.pfb></usr/share/texmf-dist/fonts/type1
 /public/amsfonts/symbols/msam10.pfb></usr/share/texmf-dist/fonts/type1/public/a
 msfonts/symbols/msbm10.pfb>
-Output written on zusammenfassung.pdf (61 pages, 724302 bytes).
+Output written on zusammenfassung.pdf (60 pages, 725190 bytes).
 PDF statistics:
- 1059 PDF objects out of 1200 (max. 8388607)
- 900 compressed objects within 9 object streams
- 313 named destinations out of 1000 (max. 500000)
+ 1053 PDF objects out of 1200 (max. 8388607)
+ 895 compressed objects within 9 object streams
+ 312 named destinations out of 1000 (max. 500000)
  637 words of extra memory for PDF output out of 10000 (max. 10000000)
 

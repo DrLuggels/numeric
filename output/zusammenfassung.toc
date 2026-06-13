@@ -31,7 +31,7 @@
 \contentsline {subsection}{\numberline {3.2}Lernziele (S.~28)}{19}{subsection.3.2}%
 \contentsline {subsection}{\numberline {3.3}Intuitiver Zugang (Hands On Experience, S.~26--28)}{19}{subsection.3.3}%
 \contentsline {subsection}{\numberline {3.4}Quantitative Charakterisierung: Notation und Definitionen (S.~29)}{20}{subsection.3.4}%
-\contentsline {subsection}{\numberline {3.5}Durchgerechnete Analyse am Sinus-Beispiel (S.~30--33)}{22}{subsection.3.5}%
+\contentsline {subsection}{\numberline {3.5}Durchgerechnete Analyse am Sinus-Beispiel (S.~30--33)}{21}{subsection.3.5}%
 \contentsline {subsection}{\numberline {3.6}Übungsaufgaben und Selbstreflexionsfragen (S.~31, 33)}{24}{subsection.3.6}%
 \contentsline {subsection}{\numberline {3.7}Recap und Ausblick (S.~33--34)}{25}{subsection.3.7}%
 \contentsline {section}{\numberline {4}Thema 4: Newton Methods (Newton-Verfahren) — S.~35--46}{26}{section.4}%
@@ -51,22 +51,22 @@
 \contentsline {subsection}{\numberline {4.11}Recap und Ausblick (S.~46)}{36}{subsection.4.11}%
 \contentsline {section}{\numberline {5}Thema 5: Globale Optimierung (Global Optimization) [S.~47--56]}{37}{section.5}%
 \contentsline {subsection}{\numberline {5.1}Motivation und Einordnung [S.~47]}{37}{subsection.5.1}%
-\contentsline {subsection}{\numberline {5.2}Lernziele (Learning Objectives) [S.~50]}{38}{subsection.5.2}%
-\contentsline {subsection}{\numberline {5.3}Hands On: Shekel's Foxholes [S.~48--50]}{38}{subsection.5.3}%
-\contentsline {subsection}{\numberline {5.4}Definitionen: Globale Optimierungsstrategien [S.~51--53]}{40}{subsection.5.4}%
-\contentsline {subsection}{\numberline {5.5}Newtons Methode zum Finden von Minima [S.~53]}{44}{subsection.5.5}%
-\contentsline {subsection}{\numberline {5.6}Durchgerechnete Beispiele: Strategien auf konkreten Zahlen [S.~54--55]}{45}{subsection.5.6}%
-\contentsline {subsection}{\numberline {5.7}Wissenswertes aus Randnotizen und Fu{\ss }noten}{46}{subsection.5.7}%
-\contentsline {subsection}{\numberline {5.8}Übungsaufgaben und Selbstreflexionsfragen des Skripts}{46}{subsection.5.8}%
-\contentsline {subsection}{\numberline {5.9}Recap of Key Concepts [S.~56]}{47}{subsection.5.9}%
-\contentsline {section}{\numberline {6}Thema 6: Numerische Integration (Numerical Integration) [S.~57--70]}{48}{section.6}%
-\contentsline {subsection}{\numberline {6.1}Motivation und Einordnung [S.~57]}{48}{subsection.6.1}%
-\contentsline {subsection}{\numberline {6.2}Lernziele (Learning Objectives) [S.~60]}{49}{subsection.6.2}%
-\contentsline {subsection}{\numberline {6.3}Hands On: Hochfrequente Landschaften und Glättung durch Integration [S.~58--60]}{49}{subsection.6.3}%
-\contentsline {subsection}{\numberline {6.4}Quadraturregeln: Definitionen und Herleitungen [S.~61--64]}{51}{subsection.6.4}%
-\contentsline {subsection}{\numberline {6.5}Monte-Carlo-Integration und der Fluch der Dimensionalität [S.~64--65]}{54}{subsection.6.5}%
-\contentsline {subsection}{\numberline {6.6}Durchgerechnete Beispiele: $\DOTSI \intop \ilimits@ _{-2}^{-1}\sin (x)\,dx$ mit allen Methoden [S.~66--68]}{56}{subsection.6.6}%
-\contentsline {subsection}{\numberline {6.7}Wissenswertes aus Randnotizen und Fu{\ss }noten}{59}{subsection.6.7}%
-\contentsline {subsection}{\numberline {6.8}Übungsaufgaben und Selbstreflexionsfragen des Skripts}{59}{subsection.6.8}%
-\contentsline {subsection}{\numberline {6.9}Recap of Key Concepts [S.~69]}{60}{subsection.6.9}%
+\contentsline {subsection}{\numberline {5.2}Lernziele (Learning Objectives) [S.~50]}{37}{subsection.5.2}%
+\contentsline {subsection}{\numberline {5.3}Hands On: Shekel's Foxholes [S.~48--50]}{37}{subsection.5.3}%
+\contentsline {subsection}{\numberline {5.4}Definitionen: Globale Optimierungsstrategien [S.~51--53]}{39}{subsection.5.4}%
+\contentsline {subsection}{\numberline {5.5}Newtons Methode zum Finden von Minima [S.~53]}{43}{subsection.5.5}%
+\contentsline {subsection}{\numberline {5.6}Durchgerechnete Beispiele: Strategien auf konkreten Zahlen [S.~54--55]}{44}{subsection.5.6}%
+\contentsline {subsection}{\numberline {5.7}Wissenswertes aus Randnotizen und Fu{\ss }noten}{44}{subsection.5.7}%
+\contentsline {subsection}{\numberline {5.8}Übungsaufgaben und Selbstreflexionsfragen des Skripts}{44}{subsection.5.8}%
+\contentsline {subsection}{\numberline {5.9}Recap of Key Concepts [S.~56]}{46}{subsection.5.9}%
+\contentsline {section}{\numberline {6}Thema 6: Numerische Integration (Numerical Integration) [S.~57--70]}{47}{section.6}%
+\contentsline {subsection}{\numberline {6.1}Motivation und Einordnung [S.~57]}{47}{subsection.6.1}%
+\contentsline {subsection}{\numberline {6.2}Lernziele (Learning Objectives) [S.~60]}{47}{subsection.6.2}%
+\contentsline {subsection}{\numberline {6.3}Hands On: Hochfrequente Landschaften und Glättung durch Integration [S.~58--60]}{48}{subsection.6.3}%
+\contentsline {subsection}{\numberline {6.4}Quadraturregeln: Definitionen und Herleitungen [S.~61--64]}{49}{subsection.6.4}%
+\contentsline {subsection}{\numberline {6.5}Monte-Carlo-Integration und der Fluch der Dimensionalität [S.~64--65]}{53}{subsection.6.5}%
+\contentsline {subsection}{\numberline {6.6}Durchgerechnete Beispiele: $\DOTSI \intop \ilimits@ _{-2}^{-1}\sin (x)\,dx$ mit allen Methoden [S.~66--68]}{55}{subsection.6.6}%
+\contentsline {subsection}{\numberline {6.7}Wissenswertes aus Randnotizen und Fu{\ss }noten}{57}{subsection.6.7}%
+\contentsline {subsection}{\numberline {6.8}Übungsaufgaben und Selbstreflexionsfragen des Skripts}{58}{subsection.6.8}%
+\contentsline {subsection}{\numberline {6.9}Recap of Key Concepts [S.~69]}{59}{subsection.6.9}%
 \providecommand \tocbasic@end@toc@file {}\tocbasic@end@toc@file 

@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.29 (TeX Live 2026/Arch Linux) (preloaded format=pdflatex 2026.6.12)  12 JUN 2026 13:29
+This is pdfTeX, Version 3.141592653-2.6-1.40.29 (TeX Live 2026/Arch Linux) (preloaded format=pdflatex 2026.6.1)  13 JUN 2026 14:33
 entering extended mode
  restricted \write18 enabled.
  %&-line parsing enabled.
@@ -644,8 +644,8 @@ L3 programming layer <2026-01-19>
  ) 
 Here is how much of TeX's memory you used:
  14930 strings out of 469462
- 262697 string characters out of 5468614
- 821960 words of memory out of 5000000
+ 262697 string characters out of 5468615
+ 821980 words of memory out of 5000000
  43352 multiletter control sequences out of 15000+600000
  700474 words of font info for 95 fonts, out of 8000000 for 9000
  14 hyphenation exceptions out of 8191
@@ -660,7 +660,7 @@ ype1/public/lm/lmri10.pfb></usr/share/texmf-dist/fonts/type1/public/lm/lmssbx10
 .pfb></usr/share/texmf-dist/fonts/type1/public/lm/lmsy10.pfb></usr/share/texmf-
 dist/fonts/type1/public/lm/lmsy8.pfb></usr/share/texmf-dist/fonts/type1/public/
 amsfonts/symbols/msam10.pfb>
-Output written on uebung_02_floating_point_arithmetic.pdf (7 pages, 236353 byte
+Output written on uebung_02_floating_point_arithmetic.pdf (7 pages, 236351 byte
 s).
 PDF statistics:
  211 PDF objects out of 1000 (max. 8388607)
